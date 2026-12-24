@@ -1,0 +1,39 @@
+{
+  "name": "receiptzip-gmail",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "100% local Gmail receipt & invoice tax pack exporter (Chrome Extension MV3)",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "build:dev": "tsc --noEmit && VITE_DEV_PRO=true vite build",
+    "test": "vitest run",
+    "lint": "eslint src tests",
+    "verify:fixtures": "tsx scripts/verify-fixtures.ts",
+    "package:store": "node scripts/package-store.mjs",
+    "check": "npm run lint && npm test && npm run build"
+  },
+  "dependencies": {
+    "html2canvas": "^1.4.1",
+    "jspdf": "^2.5.2",
+    "jszip": "^3.10.1",
+    "preact": "^10.25.4"
+  },
+  "devDependencies": {
+    "@crxjs/vite-plugin": "^2.0.0-beta.32",
+    "@eslint/js": "^9.19.0",
+    "@preact/preset-vite": "^2.9.2",
+    "@tailwindcss/vite": "^4.0.6",
+    "@types/chrome": "^0.0.296",
+    "@types/node": "^22.13.0",
+    "eslint": "^9.19.0",
+    "jsdom": "^26.0.0",
+    "tailwindcss": "^4.0.6",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.3",
+    "typescript-eslint": "^8.23.0",
+    "vite": "^6.1.0",
+    "vitest": "^3.0.5"
+  }
+}

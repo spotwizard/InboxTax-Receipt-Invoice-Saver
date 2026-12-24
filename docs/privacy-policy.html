@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Privacy Policy — ReceiptZIP</title>
+    <style>
+      body {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans TC", sans-serif;
+        line-height: 1.7;
+        color: #0f172a;
+        background: #f8fafc;
+        margin: 0;
+        padding: 32px 16px;
+      }
+      main {
+        max-width: 720px;
+        margin: 0 auto;
+        background: #ffffff;
+        border: 1px solid #e2e8f0;
+        border-radius: 12px;
+        padding: 32px 36px;
+      }
+      h1 {
+        margin-top: 0;
+        color: #0f766e;
+        font-size: 1.75rem;
+      }
+      h2 {
+        margin-top: 1.75rem;
+        font-size: 1.15rem;
+        color: #1e293b;
+      }
+      p, li {
+        color: #334155;
+        font-size: 0.96rem;
+      }
+      .badge {
+        display: inline-block;
+        background: #ccfbf1;
+        color: #115e59;
+        font-weight: 600;
+        font-size: 0.85rem;
+        padding: 4px 10px;
+        border-radius: 999px;
+        margin-bottom: 12px;
+      }
+      footer {
+        margin-top: 2rem;
+        padding-top: 1rem;
+        border-top: 1px solid #e2e8f0;
+        font-size: 0.85rem;
+        color: #64748b;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <div class="badge">100% Local Processing • Zero Email Uploads</div>
+      <h1>Privacy Policy — ReceiptZIP</h1>
+      <p><strong>Effective Date:</strong> December 22, 2026</p>
+
+      <p>
+        ReceiptZIP ("we", "our", or "the extension") is a Chrome browser extension designed to help
+        you export Gmail receipts and invoices into an organized ZIP file directly on your computer.
+        Your privacy is a core architectural guarantee of this product.
+      </p>
+
+      <h2>1. 100% Local Email Processing</h2>
+      <p>
+        All email reading, receipt parsing, expense categorization, PDF generation, CSV creation,
+        and ZIP packaging happen <strong>strictly locally inside your browser</strong>.
+      </p>
+      <ul>
+        <li>We do <strong>not</strong> operate any backend server that receives your emails or attachments.</li>
+        <li>We do <strong>not</strong> request Google OAuth or Gmail API tokens (<code>gmail.readonly</code>).</li>
+        <li>We do <strong>not</strong> collect, store, sell, or share your email content, financial figures, or browsing history.</li>
+        <li>We do <strong>not</strong> embed third-party analytics, trackers, or remote scripts.</li>
+      </ul>
+
+      <h2>2. Local Browser Storage</h2>
+      <p>
+        ReceiptZIP uses Chrome's local extension storage (<code>chrome.storage.local</code>) solely on
+        your device to remember your optional Pro license status and current batch export progress.
+        This data never leaves your browser unless you manually uninstall the extension or clear
+        browser data.
+      </p>
+
+      <h2>3. Optional Pro License Verification (Gumroad)</h2>
+      <p>
+        If you choose to purchase ReceiptZIP Pro and enter a license key, the extension sends only
+        the license key and product ID to our payment and licensing provider,
+        <strong>Gumroad</strong> (<code>https://api.gumroad.com</code>), to activate and
+        periodically validate your license. No email content, Gmail addresses, or exported files are
+        ever included in license requests.
+      </p>
+
+      <h2>4. Permissions Used</h2>
+      <ul>
+        <li><code>storage</code>: Saves your local Pro license status and export progress.</li>
+        <li><code>downloads</code>: Saves the locally generated <code>.zip</code> file to your Downloads folder.</li>
+        <li><code>https://mail.google.com/*</code>: Runs receipt search and exports selected emails locally inside your active Gmail tab.</li>
+        <li><code>https://api.gumroad.com/*</code>: Activates and validates optional Pro license keys.</li>
+      </ul>
+
+      <h2>5. Contact</h2>
+      <p>
+        If you have any questions about this Privacy Policy, please contact us via the support email
+        listed on our Chrome Web Store page.
+      </p>
+
+      <footer>ReceiptZIP — Gmail Receipt &amp; Invoice Saver</footer>
+    </main>
+  </body>
+</html>
